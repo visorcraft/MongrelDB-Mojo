@@ -7,7 +7,7 @@
 
 [project]
 name = "mongreldb-mojo"
-version = "0.70.1"
+version = "0.70.2"
 description = "Pure-Mojo client for MongrelDB"
 authors = ["VisorCraft LLC"]
 
